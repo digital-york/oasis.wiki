@@ -53,10 +53,3 @@ e.g.
 ```bash
 RAILS_ENV=production rake authorities:del_terms[journals.yml,/var/tmp/journals_to_delete.csv,/var/tmp/deleted_journals.yml]
 ```
-
-### To update terms
-
-Run:
-```bash
-
-```

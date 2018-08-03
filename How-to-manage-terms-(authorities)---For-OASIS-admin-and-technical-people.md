@@ -25,11 +25,17 @@ When finished updating, create a PR and get it merged to master.
 
 Run:
 
+```bash
+RAILS_ENV=production bundle exec rake authorities:create_yaml[CSV_FILE_NAME] > config/authorities/XXXX.yml
+```
 
 
 ### To add new terms
 
+Run:
+```bash
 
+```
 
 ### To delete terms
 

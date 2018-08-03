@@ -30,13 +30,33 @@ RAILS_ENV=production bundle exec rake authorities:create_yaml[CSV_FILE_NAME] > c
 ```
 
 
-### To add new terms
+### To add new terms to existing YAML file
+
+Run:
+```bash
+rake authorities:add_terms[AUTHORITY_YAML_FILE,NEW_TERMS_CSV,UPDATED_YAML_FILE]
+```
+
+e.g.
+```bash
+rake authorities:add_terms[journals.yml,/var/tmp/new_journals.csv,/var/tmp/updated_journals.yml]
+```
+
+### To delete terms
+
+Run:
+```bash
+RAILS_ENV=production rake authorities:del_terms[ORIGINAL_YAML_FILE,TERMS_TO_DELETE_LIST.csv,UPDATED_YAML_FILE]
+```
+e.g. 
+
+```bash
+RAILS_ENV=production rake authorities:del_terms[journals.yml,/var/tmp/journals_to_delete.csv,/var/tmp/deleted_journals.yml]
+```
+
+### To update terms
 
 Run:
 ```bash
 
 ```
-
-### To delete terms
-
-### To update terms

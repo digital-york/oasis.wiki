@@ -33,6 +33,8 @@ World Englishes
 
 ### To delete terms
 
+You need to provide a similar CSV file, containing all terms to be deleted.
+
 ### To update terms
 
 ## For Technical people
@@ -57,7 +59,6 @@ Run:
 RAILS_ENV=production bundle exec rake authorities:create_yaml[CSV_FILE_NAME] > config/authorities/XXXX.yml
 ```
 
-
 ### To add new terms to existing YAML file
 
 Run:
@@ -76,10 +77,12 @@ Then check journals_new.yml and overwrite journals.yml if it is correct.
 
 Run:
 ```bash
-RAILS_ENV=production rake authorities:del_terms[ORIGINAL_YAML_FILE,TERMS_TO_DELETE_LIST.csv,UPDATED_YAML_FILE]
+bundle exec rake authorities:del_terms[ORIGINAL_YAML_FILE,TERMS_TO_DELETE_LIST.csv,UPDATED_YAML_FILE]
 ```
 e.g. 
 
 ```bash
-RAILS_ENV=production rake authorities:del_terms[journals.yml,/var/tmp/journals_to_delete.csv,/var/tmp/deleted_journals.yml]
+bundle exec rake authorities:del_terms[config/authorities/journals.yml,lib/assets/authorities/delete/20180807_journals.csv,config/authorities/journals_new.yml]
 ```
+
+Check journals_new.yml and overwrite journals.yml.

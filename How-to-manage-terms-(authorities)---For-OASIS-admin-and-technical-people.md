@@ -42,6 +42,8 @@ e.g.
 bundle exec rake authorities:add_terms[config/authorities/journals.yml,lib/assets/authorities/add/20180807_journals.csv,config/authorities/journals_new.yml]
 ```
 
+Then check journals_new.yml and overwrite journals.yml if it is correct.
+
 ### To delete terms
 
 Run:

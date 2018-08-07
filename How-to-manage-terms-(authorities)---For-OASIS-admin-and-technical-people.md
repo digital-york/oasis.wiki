@@ -6,6 +6,7 @@
 You need to provide a CSV file, containing all new terms, e.g.
 
 20180807_journals_to_add.csv:
+
 ----------------------------
 ```text
 Applied Linguistics Review

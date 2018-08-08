@@ -37,6 +37,10 @@ You need to provide a similar CSV file, containing all terms to be deleted.
 
 ### To update terms
 
+You need to provide a CSV file, containing all old and new terms, seperated by ',,,', e.g.
+
+Acquisition,,,AcquisitionUpdated
+
 ## For Technical people
 
 There are some rake tasks in app/lib/tasks/authorities.rake. As long as received the required CSV file, run individual rake tasks to do the CRUD. 

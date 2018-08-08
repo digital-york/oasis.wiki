@@ -93,6 +93,8 @@ Check UPDATED_YAML_FILE and overwrite ORIGINAL_YAML_FILE.
 
 ### To update terms
 
+**NB: This task has not been tested, due to a local Solr problem.**
+
 Run:
 ```bash
 bundle exec rake authorities:update_terms[ORIGINAL_YAML_FILE,TERMS_TO_UPDATE_LIST.csv,UPDATED_YAML_FILE]

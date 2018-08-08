@@ -75,7 +75,7 @@ e.g.
 bundle exec rake authorities:add_terms[config/authorities/journals.yml,lib/assets/authorities/add/20180807_journals.csv,config/authorities/journals_new.yml]
 ```
 
-Then check journals_new.yml and overwrite journals.yml if it is correct.
+Check UPDATED_YAML_FILE and overwrite ORIGINAL_YAML_FILE.
 
 ### To delete terms
 
@@ -89,4 +89,18 @@ e.g.
 bundle exec rake authorities:del_terms[config/authorities/journals.yml,lib/assets/authorities/delete/20180807_journals.csv,config/authorities/journals_new.yml]
 ```
 
-Check journals_new.yml and overwrite journals.yml.
+Check UPDATED_YAML_FILE and overwrite ORIGINAL_YAML_FILE.
+
+### To update terms
+
+Run:
+```bash
+bundle exec rake authorities:update_terms[ORIGINAL_YAML_FILE,TERMS_TO_UPDATE_LIST.csv,UPDATED_YAML_FILE]
+```
+e.g. 
+
+```bash
+bundle exec rake authorities:update_terms[config/authorities/research_areas.yml,lib/assets/authorities/update/20180808_topics.csv,config/authorities/topics_new.yml]
+```
+
+Check UPDATED_YAML_FILE and overwrite ORIGINAL_YAML_FILE.
